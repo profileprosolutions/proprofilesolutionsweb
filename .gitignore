@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+node_modules/
+dist/
+build/
+.expo/
+.next/
+.DS_Store
+*.log
+*.pem
+*.key
+*.p12
